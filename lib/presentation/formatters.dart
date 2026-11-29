@@ -2,7 +2,8 @@
 abstract final class Formatters {
   /// Prices are shown in Indian Rupees (INR). The API does not specify a
   /// currency, so this is a display choice.
-  static const currencySymbol = '₹';
+
+  static const String currencySymbol = '\$';
 
   /// Indian numbering: `220` -> `₹220`, `19.5` -> `₹19.50`,
   /// `1250` -> `₹1,250`, `1234567` -> `₹12,34,567`.
